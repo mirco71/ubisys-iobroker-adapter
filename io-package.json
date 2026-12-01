@@ -1,0 +1,98 @@
+{
+  "common": {
+    "name": "ubisys",
+    "version": "0.1.1",
+    "news": {
+      "0.1.1": {
+        "en": "Reset up, down and stop to false automatically",
+        "de": "up, down und stop werden automatisch auf false zurückgesetzt"
+      },
+      "0.1.0": {
+        "en": "Initial version: local WebSocket connection, switching, dimming and blind control",
+        "de": "Erste Version: lokale WebSocket-Verbindung, Schalten, Dimmen und Behangsteuerung"
+      }
+    },
+    "title": "ubisys G1",
+    "titleLang": {
+      "en": "ubisys G1",
+      "de": "ubisys G1"
+    },
+    "desc": {
+      "en": "Local control of ubisys J1, D1 and S1 devices through the Zigbee Gateway G1",
+      "de": "Lokale Steuerung von ubisys J1, D1 und S1 ueber das Zigbee Gateway G1"
+    },
+    "authors": [
+      "ioBroker.ubisys contributors"
+    ],
+    "keywords": [
+      "ubisys",
+      "zigbee",
+      "G1"
+    ],
+    "licenseInformation": {
+      "type": "free",
+      "license": "MIT"
+    },
+    "platform": "Javascript/Node.js",
+    "icon": "ubisys.svg",
+    "extIcon": "ubisys.svg",
+    "enabled": true,
+    "mode": "daemon",
+    "tier": 3,
+    "type": "lighting",
+    "connectionType": "local",
+    "dataSource": "push",
+    "adminUI": {
+      "config": "json"
+    },
+    "compact": false,
+    "materialize": false,
+    "dependencies": [
+      {
+        "js-controller": ">=6.0.11"
+      }
+    ],
+    "globalDependencies": [
+      {
+        "admin": ">=7.0.0"
+      }
+    ]
+  },
+  "native": {
+    "host": "",
+    "port": 0,
+    "useTls": false,
+    "token": "",
+    "invertLift": false
+  },
+  "encryptedNative": [
+    "token"
+  ],
+  "protectedNative": [
+    "token"
+  ],
+  "objects": [],
+  "instanceObjects": [
+    {
+      "_id": "info",
+      "type": "channel",
+      "common": {
+        "name": "Information"
+      },
+      "native": {}
+    },
+    {
+      "_id": "info.connection",
+      "type": "state",
+      "common": {
+        "role": "indicator.connected",
+        "name": "Connected to the gateway",
+        "type": "boolean",
+        "read": true,
+        "write": false,
+        "def": false
+      },
+      "native": {}
+    }
+  ]
+}

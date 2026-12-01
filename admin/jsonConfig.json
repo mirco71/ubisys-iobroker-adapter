@@ -1,0 +1,56 @@
+{
+  "type": "panel",
+  "i18n": false,
+  "items": {
+    "host": {
+      "type": "text",
+      "label": "Gateway host (name or IP address)",
+      "help": "Only the host name or IP address, without http:// and without path.",
+      "xs": 12,
+      "sm": 12,
+      "md": 6,
+      "lg": 6
+    },
+    "port": {
+      "type": "number",
+      "label": "Port (0 = default 80 / 443)",
+      "min": 0,
+      "max": 65535,
+      "xs": 12,
+      "sm": 6,
+      "md": 3,
+      "lg": 3
+    },
+    "useTls": {
+      "type": "checkbox",
+      "label": "Use TLS (wss)",
+      "help": "Without TLS the token is sent unencrypted over the local network.",
+      "newLine": true,
+      "xs": 12,
+      "sm": 12,
+      "md": 6,
+      "lg": 6
+    },
+    "token": {
+      "type": "password",
+      "label": "Authentication token",
+      "help": "Created in the gateway web interface: Settings, Integrations, Authentication Tokens. Scopes: facility-discover, facility-control, facility-state.",
+      "visible": true,
+      "newLine": true,
+      "xs": 12,
+      "sm": 12,
+      "md": 6,
+      "lg": 6
+    },
+    "invertLift": {
+      "type": "checkbox",
+      "label": "Invert blind position (LiftPercentage)",
+      "help": "Check what 0 % means for your blind first, then invert if needed. Tilt is never inverted.",
+      "newLine": true,
+      "xs": 12,
+      "sm": 12,
+      "md": 6,
+      "lg": 6
+    }
+  }
+}
